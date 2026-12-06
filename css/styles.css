@@ -1,0 +1,690 @@
+
+/* ========================================
+   1. ОСНОВНЫЕ НАСТРОЙКИ
+======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  background: #f5f3ee;
+  color: #24251f;
+  font-family: "DM Sans", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+
+/* ========================================
+   2. ШАПКА И НАВИГАЦИЯ
+======================================== */
+
+.site-header {
+  height: 78px;
+  padding: 0 6vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  background: rgba(245, 243, 238, 0.94);
+  backdrop-filter: blur(12px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid #dedbd2;
+}
+
+.brand {
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.brand span {
+  color: #a85f6b;
+}
+
+.nav {
+  display: flex;
+  gap: 28px;
+}
+
+.nav a,
+.languages button {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.nav a {
+  color: #66665e;
+  transition: color 0.2s;
+}
+
+.nav a:hover,
+.nav a:focus {
+  color: #a85f6b;
+}
+
+.languages {
+  display: flex;
+  gap: 5px;
+}
+
+.lang {
+  border: 1px solid transparent;
+  background: transparent;
+  padding: 7px 8px;
+  color: #777;
+  cursor: pointer;
+}
+
+.lang.active {
+  border-color: #a85f6b;
+  color: #a85f6b;
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: none;
+  font-size: 23px;
+  color: #24251f;
+}
+
+
+/* ========================================
+   3. ОБЩИЕ НАСТРОЙКИ СЕКЦИЙ
+======================================== */
+
+.section {
+  padding: 110px 10vw;
+  border-bottom: 1px solid #dedbd2;
+}
+
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  font-weight: 700;
+  color: #a85f6b;
+  margin: 0 0 24px;
+}
+
+.section h2 {
+  font: 500 clamp(38px, 5vw, 62px)/1.08 "Playfair Display", Georgia, serif;
+  letter-spacing: -0.035em;
+  margin: 0;
+}
+
+.section-body {
+  max-width: 570px;
+  padding-top: 42px;
+}
+
+.section-body p {
+  font-size: 17px;
+  margin: 0 0 20px;
+}
+
+.muted,
+.small-note {
+  color: #77766e;
+}
+
+.small-note {
+  font-size: 12px;
+  margin-top: 18px;
+}
+
+
+/* ========================================
+   4. ГЛАВНЫЙ ЭКРАН — HERO
+======================================== */
+
+.hero {
+  min-height: 650px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  position: relative;
+  padding-top: 85px;
+  padding-bottom: 100px;
+}
+
+.hero h1 {
+  font: 600 clamp(64px, 9vw, 120px)/0.95 "Playfair Display", Georgia, serif;
+  letter-spacing: -0.055em;
+  margin: 0 0 28px;
+}
+
+.hero h1 em,
+h2 em {
+  font-weight: 500;
+  color: #a85f6b;
+}
+
+.hero-lead {
+  max-width: 470px;
+  color: #66665e;
+  font-size: 17px;
+  margin: 0 0 32px;
+}
+
+.text-link {
+  display: inline-flex;
+  gap: 16px;
+  align-items: center;
+  border-bottom: 1px solid #a85f6b;
+  padding-bottom: 7px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.hero-art {
+  height: 390px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.art-circle {
+  width: min(30vw, 330px);
+  height: min(30vw, 330px);
+  border-radius: 50%;
+  background: #e7c2c7;
+  position: absolute;
+  right: 15%;
+  top: 8%;
+  box-shadow: inset -30px -20px 0 #d7a3ab;
+}
+
+.art-line {
+  height: 440px;
+  width: 1px;
+  background: #a85f6b;
+  transform: rotate(38deg);
+  position: absolute;
+}
+
+.art-mark {
+  font: italic 88px "Playfair Display", serif;
+  color: #f5f3ee;
+  z-index: 1;
+  transform: rotate(-10deg);
+  letter-spacing: -0.06em;
+}
+
+.hero-bottom {
+  position: absolute;
+  bottom: 32px;
+  left: 10vw;
+  right: 10vw;
+  display: flex;
+  justify-content: space-between;
+  font-size: 9px;
+  letter-spacing: 0.16em;
+  color: #777;
+}
+
+
+/* ========================================
+   5. ОБРАЗОВАНИЕ И TIMELINE
+======================================== */
+
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10vw;
+}
+
+.timeline {
+  margin-top: 45px;
+  border-top: 1px solid #c9c6bd;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 1fr 2.4fr auto;
+  gap: 25px;
+  align-items: start;
+  padding: 28px 0;
+  border-bottom: 1px solid #c9c6bd;
+}
+
+.timeline-date,
+.item-no {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: #a85f6b;
+}
+
+.timeline-item h3,
+.experience-grid h3 {
+  font: 500 23px "Playfair Display", serif;
+  margin: 0 0 5px;
+}
+
+.timeline-item p,
+.experience-grid p {
+  margin: 0;
+  color: #77766e;
+  font-size: 14px;
+}
+
+
+/* ========================================
+   6. ПРОЕКТЫ
+======================================== */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 42px;
+}
+
+.project-card {
+  min-height: 310px;
+  padding: 30px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Нежно-розовая карточка UniHelper */
+
+.project-pink {
+  background: #f8e8ed;
+  color: #49363d;
+}
+
+/* Светлая карточка Mini Auction System */
+
+.project-light {
+  background: #e7dfd3;
+  color: #292b27;
+}
+
+/* Тёмная карточка, если понадобится в будущем */
+
+.project-dark {
+  background: #292b27;
+  color: #f5f3ee;
+}
+
+.project-index,
+.tag {
+  font-size: 9px;
+  letter-spacing: 0.16em;
+}
+
+.project-symbol {
+  font: 70px "Playfair Display", serif;
+  opacity: 0.75;
+  margin: 24px 0 5px;
+}
+
+.project-card h3 {
+  font: 500 29px "Playfair Display", serif;
+  margin: 0 0 8px;
+}
+
+.project-card p {
+  font-size: 14px;
+  max-width: 390px;
+  color: inherit;
+  opacity: 0.75;
+  margin: 0 0 25px;
+}
+
+.tag {
+  margin-top: auto;
+  opacity: 0.7;
+}
+
+
+/* ========================================
+   7. НАВЫКИ
+======================================== */
+
+.skills-wrap {
+  padding-top: 10px;
+}
+
+.skill-group {
+  margin-bottom: 34px;
+}
+
+.skill-group h3 {
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  color: #a85f6b;
+  margin: 0 0 15px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.chips span {
+  border: 1px solid #cbc7bd;
+  border-radius: 30px;
+  padding: 9px 15px;
+  font-size: 13px;
+}
+
+
+/* ========================================
+   8. ОПЫТ И ДОСТИЖЕНИЯ
+======================================== */
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  margin-top: 45px;
+}
+
+.mini-number {
+  font-size: 10px;
+  color: #a85f6b;
+  letter-spacing: 0.15em;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.experience-grid p {
+  max-width: 440px;
+  line-height: 1.8;
+}
+
+
+/* ========================================
+   9. ЗАКЛЮЧИТЕЛЬНЫЙ БЛОК
+======================================== */
+
+.closing {
+  background: #e9e3d9;
+}
+
+.closing h2 {
+  font-size: clamp(48px, 7vw, 84px);
+}
+
+.closing > p:last-child {
+  max-width: 570px;
+  margin: 30px 0 0;
+  color: #66665e;
+}
+
+
+/* ========================================
+   10. КОНТАКТЫ И FOOTER
+======================================== */
+
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10vw;
+  align-items: center;
+}
+
+.contact-copy {
+  max-width: 440px;
+}
+
+.contact-copy p {
+  font-size: 17px;
+}
+
+.contact-copy .muted {
+  font-size: 12px;
+}
+
+.footer {
+  padding: 25px 6vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 10px;
+  color: #77766e;
+}
+
+.footer a {
+  letter-spacing: 0.1em;
+  color: #a85f6b;
+}
+
+.footer span:nth-child(2) {
+  max-width: 460px;
+  text-align: center;
+}
+
+
+/* ========================================
+   11. ДОСТУПНОСТЬ
+======================================== */
+
+:focus-visible {
+  outline: 2px solid #a85f6b;
+  outline-offset: 4px;
+}
+
+
+/* ========================================
+   12. ПЛАНШЕТЫ
+======================================== */
+
+@media (max-width: 850px) {
+  .site-header {
+    padding: 0 5vw;
+  }
+
+  .nav {
+    gap: 15px;
+  }
+
+  .nav a {
+    font-size: 10px;
+  }
+
+  .section {
+    padding: 85px 7vw;
+  }
+
+  .hero {
+    padding-top: 70px;
+  }
+
+  .hero-bottom {
+    left: 7vw;
+    right: 7vw;
+  }
+
+  .split,
+  .contact {
+    gap: 5vw;
+  }
+
+  .footer {
+    padding: 24px 5vw;
+  }
+}
+
+
+/* ========================================
+   13. МОБИЛЬНЫЕ УСТРОЙСТВА
+======================================== */
+
+@media (max-width: 650px) {
+  .site-header {
+    height: 68px;
+    gap: 10px;
+  }
+
+  .menu-toggle {
+    display: block;
+    order: 3;
+  }
+
+  .languages {
+    margin-left: auto;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    padding: 18px 7vw 24px;
+    background: #f5f3ee;
+    border-bottom: 1px solid #dedbd2;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+
+  .nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    padding-top: 78px;
+    padding-bottom: 100px;
+  }
+
+  .hero-art {
+    height: 260px;
+    margin-top: 30px;
+  }
+
+  .art-circle {
+    width: 220px;
+    height: 220px;
+    right: 20%;
+  }
+
+  .art-mark {
+    font-size: 66px;
+  }
+
+  .hero-bottom {
+    bottom: 25px;
+  }
+
+  .section {
+    padding: 75px 7vw;
+  }
+
+  .split,
+  .contact {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .section-body {
+    padding-top: 0;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+  }
+
+  .timeline-date {
+    grid-column: 1 / -1;
+  }
+
+  .timeline-item h3 {
+    font-size: 20px;
+  }
+
+  .project-grid,
+  .experience-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .project-card {
+    min-height: 270px;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer span:nth-child(2) {
+    text-align: left;
+  }
+
+  .closing h2 {
+    font-size: 48px;
+  }
+}
+
+
+/* ========================================
+   14. ОТКЛЮЧЕНИЕ ЛИШНИХ АНИМАЦИЙ
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.contact-links a {
+  color: inherit;
+  text-decoration: none;
+  font-size: 0.95rem;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 5px;
+  transition: opacity 0.2s ease;
+}
+
+.contact-links a:hover {
+  opacity: 0.6;
+}
