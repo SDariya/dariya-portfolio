@@ -688,3 +688,17 @@ h2 em {
 .contact-links a:hover {
   opacity: 0.6;
 }
+.hero-art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-logo {
+  display: block;
+  width: 75%;
+  max-width: 340px;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto;
+}
