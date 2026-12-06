@@ -1,0 +1,37 @@
+# Dariya Sharipkazy — Personal Portfolio
+
+A multilingual personal portfolio website created for TSIS #01.
+
+## Live Website
+
+https://dariya-portfolio.lovestoblog.com
+
+## Technologies
+
+- HTML5
+- CSS3
+- JavaScript
+
+## Features
+
+- English, Russian and Kazakh language support
+- Responsive desktop and mobile layout
+- Education and project sections
+- Skills and experience
+- Personal goals
+- Contact links
+
+## Project Structure
+
+- `index.html` — website structure
+- `css/styles.css` — styling and responsive layout
+- `js/script.js` — language switching and interactions
+
+## Deployment
+
+Hosted on InfinityFree with HTTPS.
+
+## Author
+
+Dariya Sharipkazy  
+GitHub: https://github.com/SDariya
