@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Dariya Sharipkazy, Information Systems student.">
+  <meta name="theme-color" content="#f5f3ee">
+  <title>Dariya Sharipkazy — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Dariya Sharipkazy, home">SDR<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav" aria-label="Main navigation">
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#education" data-i18n="navEducation">Education</a>
+      <a href="#work" data-i18n="navWork">Work</a>
+      <a href="#skills" data-i18n="navSkills">Skills</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="languages" aria-label="Choose language">
+      <button class="lang active" data-lang="en" aria-pressed="true">EN</button>
+      <button class="lang" data-lang="ru" aria-pressed="false">RU</button>
+      <button class="lang" data-lang="kk" aria-pressed="false">KZ</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="heroEyebrow">INFORMATION SYSTEMS · PORTFOLIO</p>
+        <h1 data-i18n="heroTitle">Dariya<br><em>Sharipkazy.</em></h1>
+        <p class="hero-lead" data-i18n="heroLead">A student exploring the intersection of technology, creativity and thoughtful problem-solving.</p>
+        <a class="text-link" href="#work"><span data-i18n="heroCta">Explore my work</span> <span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="hero-art" aria-label="Abstract decorative composition">
+        <div class="art-circle"></div><div class="art-line"></div>
+        <span class="art-mark">SDR</span>
+      </div>
+      <div class="hero-bottom"><span data-i18n="heroLocation">BASED IN KAZAKHSTAN</span><span>2026</span></div>
+    </section>
+
+    <section class="section split" id="about">
+      <div><p class="eyebrow" data-i18n="aboutLabel">01 — ABOUT</p><h2 data-i18n="aboutTitle">Curious by nature.<br>Building with purpose.</h2></div>
+      <div class="section-body">
+        <p data-i18n="aboutText">I am an Information Systems student at Kazakhstan-British Technical University. I enjoy learning how technology can solve practical problems and creating clear, thoughtful digital experiences.</p>
+        <p class="muted" data-i18n="aboutText2">My interests bring together analytical thinking, design and collaboration. I value curiosity, continuous learning and turning ideas into useful outcomes.</p>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <p class="eyebrow" data-i18n="educationLabel">02 — EDUCATION</p>
+      <h2 data-i18n="educationTitle">Where I learn</h2>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-date">UNIVERSITY</span><div><h3 data-i18n="uniName">Kazakhstan-British Technical University</h3><p data-i18n="uniDesc">Information Systems</p></div><span class="item-no">01</span></article>
+        <article class="timeline-item"><span class="timeline-date">SCHOOL</span><div><h3 data-i18n="schoolName">Nazarbayev Intellectual School, Semey</h3><p data-i18n="schoolDesc">Physics and Mathematics</p></div><span class="item-no">02</span></article>
+      </div>
+    </section>
+
+<section class="section" id="work">
+  <p class="eyebrow" data-i18n="workLabel">03 — SELECTED WORK</p>
+  <h2 data-i18n="workTitle">Learning by doing</h2>
+
+  <div class="project-grid">
+    <article class="project-card project-pink">
+      <span class="project-index">PROJECT / 01</span>
+      <div class="project-symbol">✳</div>
+      <h3>UniHelper</h3>
+      <p data-i18n="uniHelperDesc">A student-focused platform designed to help students with their homework and learning.</p>
+      <span class="tag">EDUCATION · WEB PROJECT</span>
+    </article>
+
+    <article class="project-card project-light">
+      <span class="project-index">PROJECT / 02</span>
+      <div class="project-symbol">↗</div>
+      <h3>Mini Auction System</h3>
+      <p data-i18n="auctionDesc">A team project exploring online auctions, bidding logic and database operations.</p>
+      <span class="tag">SQL · DATABASES</span>
+    </article>
+  </div>
+
+  <p class="small-note" data-i18n="projectNote">Selected academic projects. Details and outcomes can be added as the work develops.</p>
+</section>
+
+    <section class="section split" id="skills">
+      <div><p class="eyebrow" data-i18n="skillsLabel">04 — TOOLKIT</p><h2 data-i18n="skillsTitle">Tools I work with</h2></div>
+      <div class="skills-wrap">
+        <div class="skill-group"><h3 data-i18n="techLabel">TECHNICAL</h3><div class="chips"><span>SQL</span><span>Python</span><span>Java</span><span>Excel</span><span>Power BI</span><span>Figma</span></div></div>
+        <div class="skill-group"><h3 data-i18n="softLabel">WORKING STYLE</h3><div class="chips"><span data-i18n="skillAnalytical">Analytical thinking</span><span data-i18n="skillTeam">Teamwork</span><span data-i18n="skillLearning">Continuous learning</span></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <p class="eyebrow" data-i18n="experienceLabel">05 — EXPERIENCE</p>
+      <h2 data-i18n="experienceTitle">Beyond the classroom</h2>
+      <div class="experience-grid">
+        <article><span class="mini-number">01</span><h3 data-i18n="internTitle">UI/UX design internship</h3><p data-i18n="internDesc">Contributed to interface and visual design tasks, including student-facing concepts and communication materials.</p></article>
+        <article><span class="mini-number">02</span><h3 data-i18n="danceTitle">Choreography teaching</h3><p data-i18n="danceDesc">Teaching experience that strengthened communication, planning and working with groups.</p></article>
+      </div>
+    </section>
+
+    <section class="section closing" id="goals">
+      <p class="eyebrow" data-i18n="goalsLabel">06 — WHAT'S NEXT</p>
+      <h2 data-i18n="goalsTitle">Always learning.<br><em>Ready for what’s next.</em></h2>
+      <p data-i18n="goalsText">I want to keep developing my technical skills, gain practical experience and contribute to projects that make everyday processes better.</p>
+    </section>
+
+<section class="section contact" id="contact">
+  <div>
+    <p class="eyebrow" data-i18n="contactLabel">07 — GET IN TOUCH</p>
+    <h2 data-i18n="contactTitle">Let's connect.</h2>
+  </div>
+
+  <div class="contact-copy">
+    <p data-i18n="contactText">
+      For academic or professional conversations, you can connect with me through a professional platform.
+    </p>
+
+    <div class="contact-links">
+      <a href="https://github.com/SDariya"
+         target="_blank"
+         rel="noopener noreferrer">
+        GitHub ↗
+      </a>
+
+      <a href="mailto:d_sharipkazy@kbtu.kz">
+        Email ↗
+      </a>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Dariya Sharipkazy</span>
+    <span data-i18n="privacy">This website shares only information intended for a public portfolio. No private contact details are displayed.</span>
+    <a href="#home" data-i18n="backTop">BACK TO TOP ↑</a>
+  </footer>
+</body>
+</html>
