@@ -1,37 +1,83 @@
-# Dariya Sharipkazy — Personal Portfolio
+# Personal Portfolio Website
 
-A multilingual personal portfolio website created for TSIS #01.
+**Author:** Dariya Sharipkazy  
+**Course Project:** TSIS #01 — Vibe-Coded Personal Website
 
-## Live Website
+## 1. Project Overview
+
+A responsive multilingual personal portfolio website presenting the author's education, projects, technical skills, experience, and future goals.
+
+## 2. Live Website
 
 https://dariya-portfolio.lovestoblog.com
 
-## Technologies
+## 3. Source Repository
 
-- HTML5
-- CSS3
-- JavaScript
+https://github.com/SDariya/dariya-portfolio
 
-## Features
+## 4. Technologies
 
-- English, Russian and Kazakh language support
-- Responsive desktop and mobile layout
-- Education and project sections
-- Skills and experience
-- Personal goals
-- Contact links
+- HTML5 — website structure and content
+- CSS3 — styling and responsive layout
+- JavaScript — interactive functionality and language switching
+- localStorage — saving the selected language preference
+- InfinityFree — web hosting
 
-## Project Structure
+## 5. Main Features
 
-- `index.html` — website structure
-- `css/styles.css` — styling and responsive layout
-- `js/script.js` — language switching and interactions
+- Three languages: English, Russian, and Kazakh
+- Responsive desktop and mobile layouts
+- Interactive navigation
+- Education, projects, skills, experience, and goals sections
+- Custom SDR logo
+- GitHub and email contact links
+- Keyboard accessibility improvements
 
-## Deployment
+## 6. Project Structure
 
-Hosted on InfinityFree with HTTPS.
+```text
+dariya-portfolio/
+├── index.html
+├── css/
+│   └── styles.css
+├── js/
+│   └── script.js
+├── images/
+│   └── logo.png
+└── README.md
+```
 
-## Author
+## 7. Architecture Diagram
+
+```mermaid
+flowchart TD
+    A[index.html] --> B[css/styles.css]
+    A --> C[js/script.js]
+    A --> D[images/logo.png]
+    B --> E[Responsive layout and styling]
+    C --> F[Language switching]
+    C --> G[Navigation interactions]
+```
+
+## 8. Deployment
+
+The website is deployed using InfinityFree and is publicly accessible through an HTTPS subdomain.
+
+## 9. Privacy
+
+The website is a static portfolio. It does not use a backend database or a built-in contact form. Visitors can contact the author through external GitHub and email links.
+
+## 10. Limitations
+
+- No backend or database.
+- No built-in contact form.
+- Uses a free hosting subdomain.
+
+## 11. License Information
+
+No separate open-source license is applied. The source code is provided for academic evaluation as part of the TSIS #01 project.
+
+## 12. Author
 
 Dariya Sharipkazy  
 GitHub: https://github.com/SDariya
