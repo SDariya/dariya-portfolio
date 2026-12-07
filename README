@@ -1,37 +1,43 @@
 # Personal Portfolio Website
 
 **Author:** Dariya Sharipkazy  
-**Course Project:** TSIS #01 — Vibe-Coded Personal Website
+**Course Project:** TSIS #01 — Vibe-Coded Personal Website  
+**Programme:** Information Systems  
+**University:** Kazakhstan-British Technical University
 
 ## 1. Project Overview
 
 A responsive multilingual personal portfolio website presenting the author's education, projects, technical skills, experience, and future goals.
 
+The website was developed using HTML5, CSS3, and vanilla JavaScript.
+
 ## 2. Live Website
 
-https://dariya-portfolio.lovestoblog.com
+[https://dariya-portfolio.lovestoblog.com](https://dariya-portfolio.lovestoblog.com)
 
 ## 3. Source Repository
 
-https://github.com/SDariya/dariya-portfolio
+[https://github.com/SDariya/dariya-portfolio](https://github.com/SDariya/dariya-portfolio)
 
 ## 4. Technologies
 
-- HTML5 — website structure and content
-- CSS3 — styling and responsive layout
-- JavaScript — interactive functionality and language switching
-- localStorage — saving the selected language preference
-- InfinityFree — web hosting
+- **HTML5** — website structure and content
+- **CSS3** — styling and responsive layout
+- **JavaScript** — interactive functionality and language switching
+- **localStorage** — saving the selected language preference
+- **GitHub** — source code repository and version control
+- **InfinityFree** — web hosting
 
 ## 5. Main Features
 
 - Three languages: English, Russian, and Kazakh
 - Responsive desktop and mobile layouts
 - Interactive navigation
-- Education, projects, skills, experience, and goals sections
+- About, Education, Projects, Skills, Experience, and What's Next sections
 - Custom SDR logo
 - GitHub and email contact links
 - Keyboard accessibility improvements
+- Language preference persistence using localStorage
 
 ## 6. Project Structure
 
@@ -44,10 +50,28 @@ dariya-portfolio/
 │   └── script.js
 ├── images/
 │   └── logo.png
+├── diagrams/
+│   ├── 1.png
+│   ├── 2.png
+│   ├── 3.png
+│   ├── 4.png
+│   ├── 5.png
+│   └── sitemap.drawio
 └── README.md
 ```
 
-## 7. Architecture Diagram
+## 7. Repository Instructions
+
+To access and run the project locally:
+
+1. Open the GitHub repository.
+2. Download the repository as a ZIP archive or clone it using Git.
+3. Extract the downloaded archive, if applicable.
+4. Open `index.html` in a web browser.
+
+The project is a static website and does not require a backend server, database, or additional package installation for local viewing.
+
+## 8. Architecture Diagram
 
 ```mermaid
 flowchart TD
@@ -57,44 +81,67 @@ flowchart TD
     B --> E[Responsive layout and styling]
     C --> F[Language switching]
     C --> G[Navigation interactions]
+    C --> H[Language preference storage]
 ```
 
-## 8. Deployment
+## 9. Design Documentation
 
-The website is deployed using InfinityFree and is publicly accessible through an HTTPS subdomain.
-
-## 9. Privacy
-
-The website is a static portfolio. It does not use a backend database or a built-in contact form. Visitors can contact the author through external GitHub and email links.
-
-## 10. Limitations
-
-- No backend or database.
-- No built-in contact form.
-- Uses a free hosting subdomain.
-
-## 11. License Information
-
-No separate open-source license is applied. The source code is provided for academic evaluation as part of the TSIS #01 project.
-
-## 12. Author
-
-Dariya Sharipkazy  
-GitHub: https://github.com/SDariya
-
-## Design Documentation
+The following diagrams are included in the `diagrams/` directory.
 
 ### Sitemap
+
 ![Sitemap](https://raw.githubusercontent.com/SDariya/dariya-portfolio/main/diagrams/1.png)
 
 ### Desktop Wireframe
+
 ![Desktop Wireframe](https://raw.githubusercontent.com/SDariya/dariya-portfolio/main/diagrams/2.png)
 
 ### Mobile Wireframe
+
 ![Mobile Wireframe](https://raw.githubusercontent.com/SDariya/dariya-portfolio/main/diagrams/3.png)
 
 ### UML Use-Case Diagram
+
 ![Use Case Diagram](https://raw.githubusercontent.com/SDariya/dariya-portfolio/main/diagrams/4.png)
 
 ### UML Component Diagram
+
 ![Component Diagram](https://raw.githubusercontent.com/SDariya/dariya-portfolio/main/diagrams/5.png)
+
+**Diagram source information:** The available editable draw.io source file is included in the `diagrams/` directory. Other diagrams are provided as PNG exports because their original editable source files are unavailable.
+
+## 10. Deployment
+
+The website is deployed using InfinityFree and is publicly accessible through an HTTPS subdomain.
+
+**Public URL:**  
+https://dariya-portfolio.lovestoblog.com
+
+## 11. Privacy
+
+The website is a static portfolio. It does not use a backend database, user accounts, or a built-in contact form.
+
+Visitors can contact the author through external GitHub and email links.
+
+## 12. Limitations
+
+- No backend or database.
+- No user accounts or authentication.
+- No built-in contact form.
+- Uses a free hosting subdomain.
+- Cross-browser compatibility testing has not been completed across multiple browsers.
+- Some project descriptions could be expanded.
+
+## 13. License Information
+
+No separate open-source license is applied to this academic project.
+
+The source code is provided for academic evaluation as part of TSIS #01. Third-party assets, fonts, and design resources remain subject to their respective licenses and terms of use.
+
+The portfolio logo was adapted by the author from a Canva template.
+
+## 14. Author
+
+**Dariya Sharipkazy**
+
+GitHub: [https://github.com/SDariya](https://github.com/SDariya)
