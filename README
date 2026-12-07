@@ -84,12 +84,17 @@ GitHub: https://github.com/SDariya
 
 ## Design Documentation
 
-![Sitemap](./diagrams/1.png)
+### Sitemap
+![Sitemap](https://raw.githubusercontent.com/SDariya/dariya-portfolio/main/diagrams/1.png)
 
-![Desktop Wireframe](./diagrams/2.png)
+### Desktop Wireframe
+![Desktop Wireframe](https://raw.githubusercontent.com/SDariya/dariya-portfolio/main/diagrams/2.png)
 
-![Mobile Wireframe](./diagrams/3.png)
+### Mobile Wireframe
+![Mobile Wireframe](https://raw.githubusercontent.com/SDariya/dariya-portfolio/main/diagrams/3.png)
 
-![Use Case UML](./diagrams/4.png)
+### UML Use-Case Diagram
+![Use Case Diagram](https://raw.githubusercontent.com/SDariya/dariya-portfolio/main/diagrams/4.png)
 
-![Component UML](./diagrams/5.png)
+### UML Component Diagram
+![Component Diagram](https://raw.githubusercontent.com/SDariya/dariya-portfolio/main/diagrams/5.png)
