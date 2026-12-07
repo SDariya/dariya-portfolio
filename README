@@ -1,7 +1,7 @@
 # Personal Portfolio Website
 
 **Author:** Dariya Sharipkazy  
-**Course Project:** TSIS #01 — Vibe-Coded Personal Website  
+**Course:** TSIS #01 — Vibe-Coded Personal Website  
 **Programme:** Information Systems  
 **University:** Kazakhstan-British Technical University
 
@@ -13,20 +13,20 @@ The website was developed using HTML5, CSS3, and vanilla JavaScript.
 
 ## 2. Live Website
 
-[https://dariya-portfolio.lovestoblog.com](https://dariya-portfolio.lovestoblog.com)
+[Open Personal Portfolio Website](https://dariya-portfolio.lovestoblog.com)
 
 ## 3. Source Repository
 
-[https://github.com/SDariya/dariya-portfolio](https://github.com/SDariya/dariya-portfolio)
+[GitHub Repository](https://github.com/SDariya/dariya-portfolio)
 
 ## 4. Technologies
 
-- **HTML5** — website structure and content
-- **CSS3** — styling and responsive layout
-- **JavaScript** — interactive functionality and language switching
-- **localStorage** — saving the selected language preference
-- **GitHub** — source code repository and version control
-- **InfinityFree** — web hosting
+- HTML5 — website structure and content
+- CSS3 — styling and responsive layout
+- JavaScript — interactive functionality and language switching
+- localStorage — saving the selected language preference
+- GitHub — source code repository and version control
+- InfinityFree — web hosting
 
 ## 5. Main Features
 
@@ -48,7 +48,7 @@ dariya-portfolio/
 │   └── styles.css
 ├── js/
 │   └── script.js
-├── images/
+├── image/
 │   └── logo.png
 ├── diagrams/
 │   ├── 1.png
@@ -71,13 +71,13 @@ To access and run the project locally:
 
 The project is a static website and does not require a backend server, database, or additional package installation for local viewing.
 
-## 8. Architecture Diagram
+## 8. Architecture
 
 ```mermaid
 flowchart TD
     A[index.html] --> B[css/styles.css]
     A --> C[js/script.js]
-    A --> D[images/logo.png]
+    A --> D[image/logo.png]
     B --> E[Responsive layout and styling]
     C --> F[Language switching]
     C --> G[Navigation interactions]
@@ -88,34 +88,33 @@ flowchart TD
 
 The following diagrams are included in the `diagrams/` directory.
 
-### Sitemap
 **Sitemap**
 
-![Sitemap](https://raw.githubusercontent.com/SDariya/dariya-portfolio/main/diagrams/1.png)nt.com/SDariya/dariya-portfolio/main/diagrams/1.png)
+![Sitemap](./diagrams/1.png)
 
-### Desktop Wireframe
+**Desktop Wireframe**
 
-![Desktop Wireframe](https://raw.githubusercontent.com/SDariya/dariya-portfolio/main/diagrams/2.png)
+![Desktop Wireframe](./diagrams/2.png)
 
-### Mobile Wireframe
+**Mobile Wireframe**
 
-![Mobile Wireframe](https://raw.githubusercontent.com/SDariya/dariya-portfolio/main/diagrams/3.png)
+![Mobile Wireframe](./diagrams/3.png)
 
-### UML Use-Case Diagram
+**UML Use-Case Diagram**
 
-![Use Case Diagram](https://raw.githubusercontent.com/SDariya/dariya-portfolio/main/diagrams/4.png)
+![Use Case Diagram](./diagrams/4.png)
 
-### UML Component Diagram
+**UML Component Diagram**
 
-![Component Diagram](https://raw.githubusercontent.com/SDariya/dariya-portfolio/main/diagrams/5.png)
+![Component Diagram](./diagrams/5.png)
 
-**Diagram source information:** The available editable draw.io source file is included in the `diagrams/` directory. Other diagrams are provided as PNG exports because their original editable source files are unavailable.
+**Diagram source information:** One editable draw.io source file is included in the `diagrams/` directory. The remaining diagrams are provided as PNG exports because their original editable source files are unavailable.
 
 ## 10. Deployment
 
 The website is deployed using InfinityFree and is publicly accessible through an HTTPS subdomain.
 
-**Public URL:**  
+**Website URL:**  
 https://dariya-portfolio.lovestoblog.com
 
 ## 11. Privacy
